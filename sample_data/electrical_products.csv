@@ -1,0 +1,34 @@
+sku,name,category,supplier,unit_cost,unit_price,lead_time_days,lead_time_std_days,moq,pack_size,unit_volume,on_hand,on_order
+CT-RC-50-5,"Resin cast CT 50/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),448.8,660.0,21.0,5.0,5.0,5.0,1.2,140.0,0.0
+CT-RC-100-5,"Resin cast CT 100/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),478.50000000000006,703.68,21.0,5.0,5.0,5.0,1.2,490.0,105.0
+CT-RC-150-5,"Resin cast CT 150/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),508.20000000000005,747.35,21.0,5.0,5.0,5.0,1.2,555.0,0.0
+CT-RC-200-5,"Resin cast CT 200/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),539.0,792.65,21.0,5.0,5.0,5.0,1.2,345.0,110.0
+CT-RC-300-5,"Resin cast CT 300/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),599.5,881.62,21.0,5.0,5.0,5.0,1.2,220.0,105.0
+CT-RC-400-5,"Resin cast CT 400/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),660.0,970.59,21.0,5.0,5.0,5.0,1.2,50.0,55.0
+CT-RC-600-5,"Resin cast CT 600/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),781.0000000000001,1148.53,21.0,5.0,5.0,5.0,1.2,50.0,0.0
+CT-RC-800-5,"Resin cast CT 800/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),902.0000000000001,1326.47,21.0,5.0,1.0,1.0,2.5,226.0,0.0
+CT-RC-1000-5,"Resin cast CT 1000/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),1023.0000000000001,1504.41,21.0,5.0,1.0,1.0,2.5,14.0,0.0
+CT-RC-1500-5,"Resin cast CT 1500/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),1325.5,1949.26,21.0,5.0,1.0,1.0,2.5,1.0,2.0
+CT-RC-2000-5,"Resin cast CT 2000/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),1628.0000000000002,2394.12,21.0,5.0,1.0,1.0,2.5,10.0,3.0
+CT-RC-3000-5,"Resin cast CT 3000/5A, Cl 1.0, 5VA",Current transformers,Supplier A (CT manufacturer),2233.0,3283.82,21.0,5.0,1.0,1.0,2.5,1.0,0.0
+CT-TW-100-5,"Ring type (tape wound) CT 100/5A, Cl 0.5",Current transformers,Supplier A (CT manufacturer),649.0,927.14,28.0,7.0,1.0,1.0,2.0,35.0,0.0
+CT-TW-200-5,"Ring type (tape wound) CT 200/5A, Cl 0.5",Current transformers,Supplier A (CT manufacturer),726.0000000000001,1037.14,28.0,7.0,1.0,1.0,2.0,75.0,0.0
+CT-TW-400-5,"Ring type (tape wound) CT 400/5A, Cl 0.5",Current transformers,Supplier A (CT manufacturer),880.0000000000001,1257.14,28.0,7.0,1.0,1.0,2.0,303.0,0.0
+CT-TW-600-5,"Ring type (tape wound) CT 600/5A, Cl 0.5",Current transformers,Supplier A (CT manufacturer),1034.0,1477.14,28.0,7.0,1.0,1.0,2.0,9.0,0.0
+CT-TW-800-5,"Ring type (tape wound) CT 800/5A, Cl 0.5",Current transformers,Supplier A (CT manufacturer),1188.0,1697.14,28.0,7.0,1.0,1.0,2.0,24.0,0.0
+CT-TW-1000-5,"Ring type (tape wound) CT 1000/5A, Cl 0.5",Current transformers,Supplier A (CT manufacturer),1342.0,1917.14,28.0,7.0,1.0,1.0,2.0,37.0,0.0
+CT-TW-1600-5,"Ring type (tape wound) CT 1600/5A, Cl 0.5",Current transformers,Supplier A (CT manufacturer),1804.0000000000002,2577.14,28.0,7.0,1.0,1.0,2.0,16.0,0.0
+CT-TW-2000-5,"Ring type (tape wound) CT 2000/5A, Cl 0.5",Current transformers,Supplier A (CT manufacturer),2112.0,3017.14,28.0,7.0,1.0,1.0,2.0,4.0,0.0
+CT-PR-100-5P10,"Protection CT 100/5A, 5P10, 10VA",Current transformers,Supplier A (CT manufacturer),1089.0,1650.0,35.0,8.0,1.0,1.0,2.5,35.0,0.0
+CT-PR-400-5P10,"Protection CT 400/5A, 5P10, 10VA",Current transformers,Supplier A (CT manufacturer),1386.0,2100.0,35.0,8.0,1.0,1.0,2.5,3.0,0.0
+CT-PR-1000-5P10,"Protection CT 1000/5A, 5P10, 10VA",Current transformers,Supplier A (CT manufacturer),1980.0000000000002,3000.0,35.0,8.0,1.0,1.0,2.5,4.0,2.0
+MTR-AMM-96,Digital ammeter 96x96 mm,Panel meters,Supplier B (meter OEM),715.0000000000001,916.67,14.0,4.0,1.0,1.0,0.8,74.0,28.0
+MTR-VLT-96,Digital voltmeter 96x96 mm,Panel meters,Supplier B (meter OEM),682.0,874.36,14.0,4.0,1.0,1.0,0.8,24.0,0.0
+MTR-MFM-3P,"Multifunction meter, 3-phase, RS485",Panel meters,Supplier B (meter OEM),3520.0000000000005,4512.82,14.0,4.0,1.0,1.0,0.8,8.0,0.0
+MTR-KWH-3P,"3-phase kWh energy meter, CT operated",Panel meters,Supplier B (meter OEM),2860.0000000000005,3666.67,14.0,4.0,1.0,1.0,0.8,30.0,0.0
+MTR-PFC-6,"Power factor controller, 6-stage",Panel meters,Supplier B (meter OEM),5280.0,6769.23,14.0,4.0,1.0,1.0,0.8,4.0,0.0
+ACC-ASS-7P,"Ammeter selector switch, 7-position",Accessories,Supplier C (accessories),231.00000000000003,385.0,7.0,2.0,10.0,10.0,0.1,260.0,20.0
+ACC-VSS-7P,"Voltmeter selector switch, 7-position",Accessories,Supplier C (accessories),220.00000000000003,366.67,7.0,2.0,10.0,10.0,0.1,50.0,0.0
+ACC-CTSL-4,"CT shorting link, 4-way terminal",Accessories,Supplier C (accessories),104.50000000000001,174.17,7.0,2.0,25.0,25.0,0.1,550.0,0.0
+ACC-IND-LED,LED indicator lamp 22 mm (R/Y/B),Accessories,Supplier C (accessories),41.800000000000004,69.67,7.0,2.0,50.0,50.0,0.1,650.0,0.0
+ACC-FUSE-2A,"Fuse holder with 2A fuse, panel",Accessories,Supplier C (accessories),66.0,110.0,7.0,2.0,20.0,20.0,0.1,100.0,60.0
